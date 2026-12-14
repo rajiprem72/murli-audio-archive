@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174d70"><title>Admin | Shiv Gyan Murli</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--ink:#17212b;--muted:#657282;--brand:#174d70;--line:#dce3ea;--accent:#e7f1f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Noto Sans Tamil","Latha",sans-serif}
+.wrap{width:min(980px,calc(100% - 28px));margin:28px auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:0 0 12px}p{margin:6px 0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 5px 20px #17212b0a}
+nav{display:flex;gap:8px;flex-wrap:wrap}a,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:10px 14px;background:var(--brand);color:white;text-decoration:none;font:inherit;cursor:pointer}
+a.secondary,.btn.secondary{background:var(--accent);color:var(--brand);border:1px solid #c8dce9}
+label{display:block;font-weight:650;margin:12px 0 5px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #cbd5df;border-radius:10px;background:white;color:var(--ink);font:inherit}
+textarea{min-height:115px;resize:vertical}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.muted{color:var(--muted);font-size:14px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.pill{display:inline-block;background:#e8f4eb;color:#23643a;padding:3px 9px;border-radius:99px;font-size:12px;font-weight:700}
+.notice{background:#fff7df;border:1px solid #f0d88b;padding:13px 15px;border-radius:12px;color:#624d12}
+.slogan{border-radius:20px;padding:clamp(24px,5vw,52px);min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:22px;text-align:center;background:#202328;color:#f7f7f7;overflow-wrap:anywhere}
+.slogan h2{font-size:clamp(25px,4.2vw,42px);line-height:1.65;font-weight:500;margin:0}
+.slogan .heading{font-size:clamp(24px,3vw,32px);font-weight:750}
+.slogan .desc{color:#c8ccd2}.slogan.light{background:#eaf3f8;color:#182b3a}.slogan.light .desc{color:#526779}
+.item{border:1px solid var(--line);padding:14px;border-radius:12px;margin:10px 0}.item strong{display:block}.small{font-size:13px;color:var(--muted)}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wrap{margin:18px auto}.card{padding:16px}}
+</style></head><body>
+<main class="wrap">
+ <header class="top"><div><h1>Daily Raja Yoga Slogan</h1><p>Shiv Gyan Murli · Content administration</p></div>
+ <nav><a href="index.html" class="secondary">User view</a><a href="manage.html">Manage slogans</a><a href="preview.html" class="secondary">Preview</a></nav></header>
+ <section class="card"><h2>Admin workspace</h2>
+ <p>Use this website to prepare and preview daily slogans. The first version exports a JSON file for publishing to your GitHub repository.</p>
+ <div class="notice"><strong>Publishing note:</strong> This is a static GitHub Pages starter. It does not provide secure administrator authentication or write directly to GitHub. Do not put a GitHub token in these HTML files. For live publishing, connect a secure backend or upload the exported JSON through GitHub.</div>
+ <div class="row" style="margin-top:16px"><a href="manage.html">Create / manage slogans</a><a href="preview.html" class="secondary">Preview today's slogan</a></div>
+ </section>
+ <section class="card"><h2>Current setup</h2><div class="grid">
+ <div><strong>Notification target time</strong><p>07:00 AM · Asia/Kolkata</p></div>
+ <div><strong>Content format</strong><p>Tamil and English Unicode text</p></div>
+ <div><strong>Content source</strong><p>data/slogans.json</p></div>
+ <div><strong>Mobile experience</strong><p>Opens inside the Shiv Gyan Murli app WebView</p></div>
+ </div></section>
+</main>
+
+<script></script></body></html>
