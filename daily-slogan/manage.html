@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174d70"><title>Manage Slogans | Shiv Gyan Murli</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--ink:#17212b;--muted:#657282;--brand:#174d70;--line:#dce3ea;--accent:#e7f1f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Noto Sans Tamil","Latha",sans-serif}
+.wrap{width:min(980px,calc(100% - 28px));margin:28px auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:0 0 12px}p{margin:6px 0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 5px 20px #17212b0a}
+nav{display:flex;gap:8px;flex-wrap:wrap}a,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:10px 14px;background:var(--brand);color:white;text-decoration:none;font:inherit;cursor:pointer}
+a.secondary,.btn.secondary{background:var(--accent);color:var(--brand);border:1px solid #c8dce9}
+label{display:block;font-weight:650;margin:12px 0 5px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #cbd5df;border-radius:10px;background:white;color:var(--ink);font:inherit}
+textarea{min-height:115px;resize:vertical}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.muted{color:var(--muted);font-size:14px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.pill{display:inline-block;background:#e8f4eb;color:#23643a;padding:3px 9px;border-radius:99px;font-size:12px;font-weight:700}
+.notice{background:#fff7df;border:1px solid #f0d88b;padding:13px 15px;border-radius:12px;color:#624d12}
+.slogan{border-radius:20px;padding:clamp(24px,5vw,52px);min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:22px;text-align:center;background:#202328;color:#f7f7f7;overflow-wrap:anywhere}
+.slogan h2{font-size:clamp(25px,4.2vw,42px);line-height:1.65;font-weight:500;margin:0}
+.slogan .heading{font-size:clamp(24px,3vw,32px);font-weight:750}
+.slogan .desc{color:#c8ccd2}.slogan.light{background:#eaf3f8;color:#182b3a}.slogan.light .desc{color:#526779}
+.item{border:1px solid var(--line);padding:14px;border-radius:12px;margin:10px 0}.item strong{display:block}.small{font-size:13px;color:var(--muted)}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wrap{margin:18px auto}.card{padding:16px}}
+</style></head><body>
+<main class="wrap">
+ <header class="top"><div><h1>Manage slogans</h1><p>Add, edit and export your daily Raja Yoga thoughts.</p></div>
+ <nav><a href="admin.html" class="secondary">Admin home</a><a href="preview.html" class="secondary">Preview</a><a href="index.html">User page</a></nav></header>
+ <section class="card">
+  <h2>Slogan details</h2>
+  <form id="sloganForm">
+   <div class="grid"><div><label for="date">Publication date</label><input id="date" type="date" required></div>
+   <div><label for="status">Status</label><select id="status"><option value="draft">Draft</option><option value="published">Published</option></select></div></div>
+   <label for="taHeading">Tamil heading</label><input id="taHeading" value="சுலோகங்கள்:">
+   <label for="taText">Tamil slogan</label><textarea id="taText" required placeholder="தமிழ் சுலோகத்தை இங்கே உள்ளிடவும்"></textarea>
+   <label for="taDesc">Tamil description (optional)</label><input id="taDesc" value="இன்றைய ராஜயோக சிந்தனை">
+   <label for="enText">English slogan (optional)</label><textarea id="enText" placeholder="Enter English translation"></textarea>
+   <label for="enDesc">English description (optional)</label><input id="enDesc" value="Raja Yoga Thought of the Day">
+   <label for="image">Background image URL (optional)</label><input id="image" type="url" placeholder="https://...">
+   <div class="row" style="margin-top:16px"><button class="btn" type="submit">Save slogan</button><button class="btn secondary" type="button" id="clear">Clear form</button></div>
+  </form>
+ </section>
+ <section class="card"><div class="top"><div><h2>Saved slogans</h2><p class="muted">Saved in this browser until you export and publish the JSON.</p></div><button class="btn" id="export">Export slogans.json</button></div>
+ <div id="list"></div></section>
+ <div class="notice">Important: browser-local changes are not visible to other users. After exporting, replace <code>data/slogans.json</code> in your GitHub repository with the downloaded file and commit the change.</div>
+</main>
+
+<script>
+const KEY='shivgyan_slogans_v1';
+const sample={"settings":{"notification_time":"07:00","timezone":"Asia/Kolkata","default_language":"ta"},"slogans":[{"id":"sample-20261214","date":"2026-12-14","status":"published","languages":{"ta":{"heading":"சுலோகங்கள்:","text":"யார் தனது திருஷ்டி, உள்ளுணர்வு மற்றும் நினைவின் சக்தி மூலம் அமைதியை அனுபவம் செய்கிறார்களோ, அவர்கள் தான் மகாதானி.","description":"இன்றைய ராஜயோக சிந்தனை"},"en":{"heading":"Today's Thought","text":"Those who experience peace through the power of their vision, inner awareness and remembrance are the great donors.","description":"Raja Yoga Thought of the Day"}},"image":"","theme":"dark"}]};
+let db; try{db=JSON.parse(localStorage.getItem(KEY))||sample}catch(e){db=sample}
+const $=id=>document.getElementById(id);
+function persist(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function clearForm(){$('sloganForm').reset();$('taHeading').value='சுலோகங்கள்:';$('taDesc').value='இன்றைய ராஜயோக சிந்தனை';$('enDesc').value='Raja Yoga Thought of the Day'}
+function render(){ $('list').innerHTML=''; [...db.slogans].sort((a,b)=>a.date.localeCompare(b.date)).forEach(s=>{
+ const el=document.createElement('div');el.className='item';
+ const ta=s.languages?.ta?.text||'';el.innerHTML=`<div class="row"><strong>${s.date}</strong><span class="pill">${s.status}</span></div><p dir="auto"></p><div class="row"><button class="btn secondary" data-edit="${s.id}">Edit</button><button class="btn secondary" data-delete="${s.id}">Delete</button></div>`;
+ el.querySelector('p').textContent=ta; $('list').appendChild(el);
+ });}
+$('sloganForm').addEventListener('submit',e=>{e.preventDefault();const date=$('date').value;if(!date)return;
+ const item={id:'slogan-'+date,languages:{ta:{heading:$('taHeading').value.trim(),text:$('taText').value.trim(),description:$('taDesc').value.trim()},en:{heading:"Today's Thought",text:$('enText').value.trim(),description:$('enDesc').value.trim()}},date,status:$('status').value,image:$('image').value.trim(),theme:'dark'};
+ db.slogans=db.slogans.filter(x=>x.date!==date);db.slogans.push(item);persist();clearForm();alert('Slogan saved in this browser. Export JSON to publish it.');});
+$('list').addEventListener('click',e=>{const id=e.target.dataset.edit||e.target.dataset.delete;if(!id)return;const s=db.slogans.find(x=>x.id===id);if(e.target.dataset.delete){if(confirm('Delete this slogan?')){db.slogans=db.slogans.filter(x=>x.id!==id);persist()}return}
+ $('date').value=s.date;$('status').value=s.status;$('taHeading').value=s.languages?.ta?.heading||'';$('taText').value=s.languages?.ta?.text||'';$('taDesc').value=s.languages?.ta?.description||'';$('enText').value=s.languages?.en?.text||'';$('enDesc').value=s.languages?.en?.description||'';$('image').value=s.image||'';window.scrollTo({top:0,behavior:'smooth'});});
+$('clear').onclick=clearForm;
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='slogans.json';a.click();URL.revokeObjectURL(a.href)};
+render();
+</script></body></html>
