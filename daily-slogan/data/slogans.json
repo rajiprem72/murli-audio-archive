@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "notification_time": "07:00",
+    "timezone": "Asia/Kolkata",
+    "default_language": "ta"
+  },
+  "slogans": [
+    {
+      "id": "sample-20261214",
+      "date": "2026-12-14",
+      "status": "published",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகங்கள்:",
+          "text": "யார் தனது திருஷ்டி, உள்ளுணர்வு மற்றும் நினைவின் சக்தி மூலம் அமைதியை அனுபவம் செய்கிறார்களோ, அவர்கள் தான் மகாதானி.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "Those who experience peace through the power of their vision, inner awareness and remembrance are the great donors.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    }
+  ]
+}
