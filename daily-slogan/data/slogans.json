@@ -26,10 +26,12 @@
     },
     {
       "id": "slogan-2026-12-15",
+      "date": "2026-12-15",
+      "status": "draft",
       "languages": {
         "ta": {
           "heading": "சுலோகன்:",
-          "text": "புத்தி என்ற விமானத்தின் மூலம் வதனத்தைச் சென்றடைந்து,\n \nஞான சூரியனின் கிரணங்களை அனுபவம் செய்வதே சக்திசாலியான யோகமாகும்.\n\nஅவ்யக்த இஷாரா: இப்பொழுது விதேஹி மற்றும் அசரீரி ஸ்திதியில்\n\nஇருப்பதற்கான பயிற்சி செய்யுங்கள்.",
+          "text": "புத்தி என்ற விமானத்தின் மூலம் வதனத்தைச் சென்றடைந்து,\n\nஞான சூரியனின் கிரணங்களை அனுபவம் செய்வதே சக்திசாலியான யோகமாகும்.\n\nஅவ்யக்த இஷாரா: இப்பொழுது விதேஹி மற்றும் அசரீரி ஸ்திதியில்\n\nஇருப்பதற்கான பயிற்சி செய்யுங்கள்.",
           "description": "இன்றைய ராஜயோக சிந்தனை"
         },
         "en": {
@@ -38,8 +40,63 @@
           "description": "Raja Yoga Thought of the Day"
         }
       },
-      "date": "2026-12-15",
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-16",
+      "date": "2026-12-16",
       "status": "draft",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "பாபா என்ற சொல்லின் வைரச்சாவி கூடவே இருக்குமானால்,\n\nசர்வ கஜானாக்களின் அனுபவம் கிடைத்துக் கொண்டே இருக்கும்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "Keep the diamond key of the word “Baba” with you and you will continue to experience all treasures.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-17",
+      "date": "2026-12-17",
+      "status": "draft",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "உங்களின் ஒவ்வொரு புதிய சங்கல்பத்தின் மூலமும்,\n\nபுதிய உலகத்தின் புதிய தோற்றத்தின் தரிசனத்தைக் காட்டுங்கள்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "Use your new thoughts to give a vision of the shining new world.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-18",
+      "date": "2026-12-18",
+      "status": "draft",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "ஒரு தந்தையைத் தவிர வேறு யாருமில்லை இந்த விதியின் மூலம்\n\nசதா விருத்தி அடைந்து கொண்டே இருங்கள்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "Constantly continue to grow by using the method of belonging to the one Father and none other.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
       "image": "",
       "theme": "dark"
     }
