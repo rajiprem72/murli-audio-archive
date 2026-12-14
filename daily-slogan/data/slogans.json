@@ -11,7 +11,7 @@
       "status": "published",
       "languages": {
         "ta": {
-          "heading": "சுலோகங்கள்:",
+          "heading": "சுலோகன்:",
           "text": "யார் தனது திருஷ்டி, உள்ளுணர்வு மற்றும் நினைவின் சக்தி மூலம் அமைதியை அனுபவம் செய்கிறார்களோ, அவர்கள் தான் மகாதானி.",
           "description": "இன்றைய ராஜயோக சிந்தனை"
         },
@@ -21,6 +21,25 @@
           "description": "Raja Yoga Thought of the Day"
         }
       },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-15",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "புத்தி என்ற விமானத்தின் மூலம் வதனத்தைச் சென்றடைந்து,\n \nஞான சூரியனின் கிரணங்களை அனுபவம் செய்வதே சக்திசாலியான யோகமாகும்.\n\nஅவ்யக்த இஷாரா: இப்பொழுது விதேஹி மற்றும் அசரீரி ஸ்திதியில்\n\nஇருப்பதற்கான பயிற்சி செய்யுங்கள்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "To reach the subtle region in the plane of your intellect and to experience the rays of the Sun of Knowledge is to have powerful yoga.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "date": "2026-12-15",
+      "status": "draft",
       "image": "",
       "theme": "dark"
     }
