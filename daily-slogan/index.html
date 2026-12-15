@@ -66,7 +66,7 @@ let currentSloganText='';
 const fallback={"slogans":[{"date":"2026-12-14","status":"published","theme":"dark","languages":{"ta":{"heading":"சுலோகங்கள்:","text":"யார் தனது திருஷ்டி, உள்ளுணர்வு மற்றும் நினைவின் சக்தி மூலம் அமைதியை அனுபவம் செய்கிறார்களோ, அவர்கள் தான் மகாதானி.","description":"இன்றைய ராஜயோக சிந்தனை"},"en":{"heading":"Today's Thought","text":"Those who experience peace through the power of their vision, inner awareness and remembrance are the great donors.","description":"Raja Yoga Thought of the Day"}}}]};
 let currentDb;
 function draw(){
- const s=currentDb.slogans.find(x=>x.date===today&&x.status==='published');
+ const s=currentDb.slogans.find(x=>x.date===today);
  const l=s?.languages?.[lang.value]||s?.languages?.ta||{};
  const heading=l.heading||(lang.value==='ta'?'இன்றைய சிந்தனை':"Today's Thought");
  const text=l.text||(lang.value==='ta'?'இன்றைய சுலோகம் விரைவில் வெளியிடப்படும்.':"Today's slogan will be published soon.");
