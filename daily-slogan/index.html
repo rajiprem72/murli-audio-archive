@@ -94,10 +94,34 @@ document.getElementById('shareBtn').addEventListener('click',()=>{
  const url='https://wa.me/?text='+encodeURIComponent(message);
  window.open(url,'_blank','noopener');
 });
-document.getElementById('copyBtn').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText(currentSloganText);document.getElementById('copyLabel').textContent=lang.value==='ta'?'நகலெடுக்கப்பட்டது':'Copied!'}
- catch(e){alert(currentSloganText)}
+
+document.getElementById('shareBtn').addEventListener('click', async () => {
+
+  const message = currentSloganText + '\n\n— Shiv Gyan Murli';
+
+  // First preference: Native Android/iPhone share sheet
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: 'Daily Raja Yoga Slogan',
+        text: message
+      });
+      return;
+    } catch (error) {
+      // User cancelled sharing: do nothing
+      if (error.name === 'AbortError') return;
+    }
+  }
+
+  // Fallback: WhatsApp HTTPS sharing
+  const whatsappURL =
+    'https://api.whatsapp.com/send?text=' +
+    encodeURIComponent(message);
+
+  window.location.href = whatsappURL;
+
 });
+
 load();
 </script>
 </body></html>
