@@ -1,3 +1,4 @@
+
 {
   "settings": {
     "notification_time": "07:00",
@@ -5,82 +6,6 @@
     "default_language": "ta"
   },
   "slogans": [
-    {
-      "id": "sample-20261214",
-      "date": "2026-12-14",
-      "status": "published",
-      "languages": {
-        "ta": {
-          "heading": "சுலோகன்:",
-          "text": "யார் தனது திருஷ்டி, உள்ளுணர்வு மற்றும் நினைவின் சக்தி மூலம் அமைதியை அனுபவம் செய்கிறார்களோ, அவர்கள் தான் மகாதானி.",
-          "description": "இன்றைய ராஜயோக சிந்தனை"
-        },
-        "en": {
-          "heading": "Today's Thought",
-          "text": "Those who experience peace through the power of their vision, inner awareness and remembrance are the great donors.",
-          "description": "Raja Yoga Thought of the Day"
-        }
-      },
-      "image": "",
-      "theme": "dark"
-    },
-    {
-      "id": "slogan-2026-12-15",
-      "date": "2026-12-15",
-      "status": "published",
-      "languages": {
-        "ta": {
-          "heading": "சுலோகன்:",
-          "text": "புத்தி என்ற விமானத்தின் மூலம் வதனத்தைச் சென்றடைந்து,\n\nஞான சூரியனின் கிரணங்களை அனுபவம் செய்வதே சக்திசாலியான யோகமாகும்.\n\nஅவ்யக்த இஷாரா: இப்பொழுது விதேஹி மற்றும் அசரீரி ஸ்திதியில்\n\nஇருப்பதற்கான பயிற்சி செய்யுங்கள்.",
-          "description": "இன்றைய ராஜயோக சிந்தனை"
-        },
-        "en": {
-          "heading": "Today's Thought",
-          "text": "To reach the subtle region in the plane of your intellect and to experience the rays of the Sun of Knowledge is to have powerful yoga.",
-          "description": "Raja Yoga Thought of the Day"
-        }
-      },
-      "image": "",
-      "theme": "dark"
-    },
-    {
-      "id": "slogan-2026-12-16",
-      "date": "2026-12-16",
-      "status": "published",
-      "languages": {
-        "ta": {
-          "heading": "சுலோகன்:",
-          "text": "பாபா என்ற சொல்லின் வைரச்சாவி கூடவே இருக்குமானால்,\n\nசர்வ கஜானாக்களின் அனுபவம் கிடைத்துக் கொண்டே இருக்கும்.",
-          "description": "இன்றைய ராஜயோக சிந்தனை"
-        },
-        "en": {
-          "heading": "Today's Thought",
-          "text": "Keep the diamond key of the word “Baba” with you and you will continue to experience all treasures.",
-          "description": "Raja Yoga Thought of the Day"
-        }
-      },
-      "image": "",
-      "theme": "dark"
-    },
-    {
-      "id": "slogan-2026-12-17",
-      "date": "2026-12-17",
-      "status": "published",
-      "languages": {
-        "ta": {
-          "heading": "சுலோகன்:",
-          "text": "உங்களின் ஒவ்வொரு புதிய சங்கல்பத்தின் மூலமும்,\n\nபுதிய உலகத்தின் புதிய தோற்றத்தின் தரிசனத்தைக் காட்டுங்கள்.",
-          "description": "இன்றைய ராஜயோக சிந்தனை"
-        },
-        "en": {
-          "heading": "Today's Thought",
-          "text": "Use your new thoughts to give a vision of the shining new world.",
-          "description": "இன்றைய ராஜயோக சிந்தனை"
-        }
-      },
-      "image": "",
-      "theme": "dark"
-    },
     {
       "id": "slogan-2026-12-18",
       "date": "2026-12-18",
@@ -94,6 +19,63 @@
         "en": {
           "heading": "Today's Thought",
           "text": "Constantly continue to grow by using the method of belonging to the one Father and none other.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-19",
+      "date": "2026-12-19",
+      "status": "published",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "தனது பறக்கும் கலை மூலமாக ஒவ்வொரு இன்னலிலும் தடையின்றி கடந்து செல்லும் பறக்கும் பறவை ஆகுக.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "With your flying stage, become a flying bird and overcome every problem without any obstruction.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-20",
+      "date": "2026-12-20",
+      "status": "published",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "ஞானச் சிந்தனையின் (மனன) சக்தியின் மூலம் கடலின் ஆழத்திற்குள் சென்று, ஞான இரத்தினங்களைப் பெறுபவர்களே ரத்தினங்களின் அதிகாரிகள் ஆகிறார்கள்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "Those who go to the bottom of the ocean with churning power claim a right to the jewels.",
+          "description": "Raja Yoga Thought of the Day"
+        }
+      },
+      "image": "",
+      "theme": "dark"
+    },
+    {
+      "id": "slogan-2026-12-21",
+      "date": "2026-12-21",
+      "status": "published",
+      "languages": {
+        "ta": {
+          "heading": "சுலோகன்:",
+          "text": "ஒவ்வொரு ஆத்மாவிடமிருந்து சுபமான ஆசீர்வாதம் பெற வேண்டுமென்றால் எல்லைக்கு அப்பாற்பட்ட சுபபாவணை மற்றும் சுப விருப்பம் என்ற நிலையில் இருங்கள்.",
+          "description": "இன்றைய ராஜயோக சிந்தனை"
+        },
+        "en": {
+          "heading": "Today's Thought",
+          "text": "In order to receive pure, good wishes from every soul, remain stable in having unlimited good wishes and pure feelings.",
           "description": "Raja Yoga Thought of the Day"
         }
       },
